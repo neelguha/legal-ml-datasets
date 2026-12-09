@@ -152,6 +152,10 @@ Neel Guha
 
 >Reading comprehension of legal text can be a particularly challenging task due to the length and complexity of legal clauses and a shortage of expert-annotated datasets. To address this challenge, we introduce the Merger Agreement Understanding Dataset (MAUD), an expert-annotated reading comprehension dataset based on the American Bar Association's 2021 Public Target Deal Points Study, with over 39,000 examples and over 47,000 total annotations. Our fine-tuned Transformer baselines show promising results, with models performing well above random on most questions. However, on a large subset of questions, there is still room for significant improvement. As the only expert-annotated merger agreement dataset, MAUD is valuable as a benchmark for both the legal profession and the NLP community.
 
+### [MTD-2026](https://huggingface.co/datasets/dhruvwalia/federal-motion-to-dismiss-rulings-2026)
+
+>600 rulings on motions to dismiss from 74 U.S. federal district courts, each with the text of the complaint it decided. We have included dates for each ruling so you can keep only the rulings made public after a model's training cutoff. New rulings are added each month, and earlier months are being collected. *(Free, gated)*
+
 ### [Multi-LexSum: Real-world Summaries of Civil Rights Lawsuits at Multiple Granularities](https://multilexsum.github.io/)
 
 >The Multi-LexSum dataset is a collection of 9,280 such legal case summaries. Multi-LexSum is distinct from other datasets in its multiple target summaries, each at a different granularity (ranging from one-sentence “extreme” summaries to multi-paragraph narrations of over five hundred words). It presents a challenging multi-document summarization task given the long length of the source documents, often exceeding two hundred pages per case. Unlike other summarization datasets that are (semi-)automatically curated, Multi-LexSum consists of expert-authored summaries: the experts—lawyers and law students—are trained to follow carefully created guidelines, and their work is reviewed by an additional expert to ensure quality.
